@@ -108,7 +108,6 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                   }}
                   whileHover={{ y: -6, transition: { duration: 0.35, ease: [0.19, 1, 0.22, 1] } }}
                   onClick={() => onSelectService(service.title)}
-                  data-cursor-text="EXPLORE"
                   className="relative h-full bg-white rounded-[32px] p-6 sm:p-7 md:p-8 flex flex-col justify-between transition-shadow duration-500 shadow-card-soft hover:shadow-card-hover border border-[#0C2B80]/[0.08] cursor-pointer overflow-hidden"
                   style={{ willChange: 'clip-path, transform, opacity' }}
                 >

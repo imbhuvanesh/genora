@@ -4,7 +4,6 @@ import { Navbar } from './components/Navbar';
 import { Footer } from './components/agency/Footer';
 import { FloatingBackToTop } from './components/FloatingBackToTop';
 import { GenoraPreloader } from './components/GenoraPreloader';
-import { CustomMouseFollower } from './components/CustomMouseFollower';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicesPage } from './pages/ServicesPage';
@@ -29,8 +28,6 @@ export function App() {
   return (
     <HashRouter>
       <ScrollToTop />
-      {/* Cuberto Mouse Follower with smooth skewing & magnetic interactions */}
-      <CustomMouseFollower />
 
       {/* 3-second Premium Organic Bubble Preloader */}
       {loading && <GenoraPreloader onComplete={() => setLoading(false)} />}

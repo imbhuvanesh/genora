@@ -122,7 +122,6 @@ export const ProductsSection: React.FC = () => {
                     ease: [0.16, 1, 0.3, 1] as const,
                   }}
                   whileHover={{ y: -6, transition: { duration: 0.35, ease: [0.19, 1, 0.22, 1] } }}
-                  data-cursor-text="TOOL"
                   className="relative h-full bg-white rounded-[32px] p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 shadow-card-soft hover:shadow-card-hover border border-[#3670FF]/15 text-[#0C2B80] overflow-hidden"
                   style={{ willChange: 'clip-path, transform, opacity' }}
                 >
