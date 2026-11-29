@@ -65,15 +65,15 @@ export const HomePage: React.FC = () => {
       </ScrollMaskReveal>
 
       {/* =========================================================================
-          STACKED CONTAINER 3: CORE DISCIPLINES / SERVICES (WARM WHITE #FAF8F2)
+          STACKED CONTAINER 3: CORE DISCIPLINES / SERVICES (ULTRAMARINE BLUE #3670FF)
          ========================================================================= */}
       <ScrollMaskReveal
         id="services"
         threshold={0.15}
         duration={1.05}
-        className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-3 sm:my-4 overflow-hidden"
+        className="w-full max-w-[1260px] bg-[#3670FF] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_25px_80px_rgba(54,112,255,0.35)] border border-white/20 my-3 sm:my-4 overflow-hidden"
       >
-        <ServicesSection onSelectService={handleSelectService} />
+        <ServicesSection onSelectService={handleSelectService} dark />
       </ScrollMaskReveal>
 
       {/* =========================================================================
@@ -101,15 +101,15 @@ export const HomePage: React.FC = () => {
       </ScrollMaskReveal>
 
       {/* =========================================================================
-          STACKED CONTAINER 6: 4-STAGE AGILE PROCESS (WARM WHITE #FAF8F2)
+          STACKED CONTAINER 6: 4-STAGE AGILE PROCESS (ULTRAMARINE BLUE #3670FF)
          ========================================================================= */}
       <ScrollMaskReveal
         id="process"
         threshold={0.15}
         duration={1.05}
-        className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-3 sm:my-4 overflow-hidden"
+        className="w-full max-w-[1260px] bg-[#3670FF] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_25px_80px_rgba(54,112,255,0.35)] border border-white/20 my-3 sm:my-4 overflow-hidden"
       >
-        <ProcessSection />
+        <ProcessSection dark />
       </ScrollMaskReveal>
 
       {/* =========================================================================

@@ -18,6 +18,7 @@ import { MaskedLineReveal, FadeUpParagraph, FadeUpText, SlowHighlight } from '..
 
 interface ServicesSectionProps {
   onSelectService: (serviceName: string) => void;
+  dark?: boolean;
 }
 
 const iconMap: Record<string, React.ElementType> = {
@@ -43,36 +44,36 @@ const serviceTwoLines: Record<string, string[]> = {
   'Digital Marketing & Performance Ads':['DIGITAL MARKETING', '& SEO ADS'],
 };
 
-export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectService }) => {
+export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectService, dark = true }) => {
   const shouldReduceMotion = useReducedMotion();
   const [activeServiceModal, setActiveServiceModal] = useState<ServiceCategory | null>(null);
 
   return (
-    <section id="services" className="relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 text-black bg-transparent overflow-hidden">
+    <section id="services" className={`relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 ${dark ? 'text-white' : 'text-black'} bg-transparent overflow-hidden`}>
       <div className="max-w-6xl mx-auto">
 
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b border-[#0C2B80]/[0.15]">
+        <div className={`flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b ${dark ? 'border-white/20' : 'border-[#0C2B80]/[0.15]'}`}>
           <div className="max-w-2xl">
             <div className="flex items-center space-x-3 mb-3">
-              <FadeUpText delay={0.05} className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#0C2B80]/10 text-black font-bold text-xs tracking-wider uppercase">
+              <FadeUpText delay={0.05} className={`inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full ${dark ? 'bg-white/15 border border-white/25 text-[#39ff14]' : 'bg-[#0C2B80]/10 text-black'} font-bold text-xs tracking-wider uppercase`}>
                 <span>Full-Spectrum Solutions</span>
               </FadeUpText>
             </div>
             
             <MaskedLineReveal
               lines={["OUR CORE DISCIPLINES", "& DIGITAL SERVICES."]}
-              className="font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black leading-[1.12]"
+              className={`font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight ${dark ? 'text-white' : 'text-black'} leading-[1.12]`}
               delay={0.1}
             />
           </div>
           
           <div className="mt-4 md:mt-0 max-w-md">
             <FadeUpParagraph
-              className="text-sm sm:text-base text-black/85 font-medium font-sans leading-relaxed"
+              className={`text-sm sm:text-base ${dark ? 'text-white/90' : 'text-black/85'} font-medium font-sans leading-relaxed`}
               delay={0.25}
             >
-              Eight cohesive disciplines covering your entire digital ecosystem — from <SlowHighlight>high-performance engineering</SlowHighlight> and enterprise ERP systems to AI automation, cinematic video and <SlowHighlight>data-driven marketing</SlowHighlight>.
+              Eight cohesive disciplines covering your entire digital ecosystem — from <SlowHighlight dark={dark}>high-performance engineering</SlowHighlight> and enterprise ERP systems to AI automation, cinematic video and <SlowHighlight dark={dark}>data-driven marketing</SlowHighlight>.
             </FadeUpParagraph>
           </div>
         </div>

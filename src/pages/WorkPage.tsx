@@ -74,9 +74,9 @@ export const WorkPage: React.FC = () => {
         <PortfolioSection />
       </div>
 
-      {/* 4-Stage Agile Delivery Process (Warm White #FAF8F2) */}
-      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-2 sm:my-3 overflow-hidden">
-        <ProcessSection />
+      {/* 4-Stage Agile Delivery Process (Ultramarine Blue #3670FF) */}
+      <div className="w-full max-w-[1260px] bg-[#3670FF] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_25px_80px_rgba(54,112,255,0.35)] border border-white/20 my-2 sm:my-3 overflow-hidden">
+        <ProcessSection dark />
       </div>
 
       {/* Bottom Conversion Callout (Ultramarine Blue #3670FF) */}

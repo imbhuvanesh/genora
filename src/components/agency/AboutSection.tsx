@@ -3,31 +3,31 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { MaskedLineReveal, FadeUpParagraph, SlowHighlight } from '../AnimatedText';
 import { Code2, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 
-export const AboutSection: React.FC<{ onExploreServices: () => void }> = ({ onExploreServices }) => {
+export const AboutSection: React.FC<{ onExploreServices: () => void; dark?: boolean }> = ({ onExploreServices, dark = true }) => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="about" className="relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 text-black bg-transparent overflow-hidden">
+    <section id="about" className={`relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 ${dark ? 'text-white' : 'text-black'} bg-transparent overflow-hidden`}>
       <div className="max-w-6xl mx-auto">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b border-[#0C2B80]/[0.12]">
+        <div className={`flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b ${dark ? 'border-white/20' : 'border-[#0C2B80]/[0.12]'}`}>
           <div className="max-w-2xl">
             <div className="flex items-center space-x-3 mb-3">
-              <span className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#3670FF]/10 text-[#3670FF] font-bold text-xs tracking-wider uppercase">
+              <span className={`inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full ${dark ? 'bg-white/15 border border-white/25 text-[#39ff14]' : 'bg-[#3670FF]/10 text-[#3670FF]'} font-bold text-xs tracking-wider uppercase`}>
                 About Genora Studio
               </span>
             </div>
             
             <MaskedLineReveal
               lines={["WE COMBINE TECHNOLOGY,", "CREATIVITY & MARKETING."]}
-              className="font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black leading-[1.12]"
+              className={`font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight ${dark ? 'text-white' : 'text-black'} leading-[1.12]`}
               delay={0.1}
             />
           </div>
           
           <div className="mt-4 md:mt-0 max-w-sm">
-            <p className="text-sm sm:text-base text-black/80 font-normal font-sans leading-relaxed">
+            <p className={`text-sm sm:text-base ${dark ? 'text-white/90' : 'text-black/80'} font-normal font-sans leading-relaxed`}>
               We are a creative technology and digital marketing agency providing complete digital solutions to businesses, startups and individuals.
             </p>
           </div>

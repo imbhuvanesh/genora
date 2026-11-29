@@ -13,34 +13,34 @@ const processTwoLines: Record<string, string[]> = {
   'Launch & Growth': ['DEPLOYMENT &', 'SCALE ENGINE'],
 };
 
-export const ProcessSection: React.FC = () => {
+export const ProcessSection: React.FC<{ dark?: boolean }> = ({ dark = true }) => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="process" className="relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 text-black bg-transparent overflow-hidden">
+    <section id="process" className={`relative w-full py-8 sm:py-10 md:py-12 px-4 sm:px-8 ${dark ? 'text-white' : 'text-black'} bg-transparent overflow-hidden`}>
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b border-[#0C2B80]/[0.15]">
+        <div className={`flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 pb-4 border-b ${dark ? 'border-white/20' : 'border-[#0C2B80]/[0.15]'}`}>
           <div className="max-w-2xl">
             <div className="flex items-center space-x-3 mb-3">
-              <FadeUpText delay={0.05} className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#0C2B80]/10 text-black font-bold text-xs tracking-wider uppercase">
+              <FadeUpText delay={0.05} className={`inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full ${dark ? 'bg-white/15 border border-white/25 text-[#39ff14]' : 'bg-[#0C2B80]/10 text-black'} font-bold text-xs tracking-wider uppercase`}>
                 <span>How We Work</span>
               </FadeUpText>
             </div>
 
             <MaskedLineReveal
               lines={["OUR 4-STAGE AGILE", "DEVELOPMENT PROCESS."]}
-              className="font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-black leading-[1.12]"
+              className={`font-sans text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight ${dark ? 'text-white' : 'text-black'} leading-[1.12]`}
               delay={0.1}
             />
           </div>
 
           <div className="mt-4 md:mt-0 max-w-md">
             <FadeUpParagraph
-              className="text-sm sm:text-base text-black/85 font-medium font-sans leading-relaxed"
+              className={`text-sm sm:text-base ${dark ? 'text-white/90' : 'text-black/85'} font-medium font-sans leading-relaxed`}
               delay={0.25}
             >
-              A battle-tested methodology designed to <SlowHighlight>eliminate ambiguity</SlowHighlight>, <SlowHighlight>ship on time</SlowHighlight>, and maximize <SlowHighlight>commercial impact</SlowHighlight>.
+              A battle-tested methodology designed to <SlowHighlight dark={dark}>eliminate ambiguity</SlowHighlight>, <SlowHighlight dark={dark}>ship on time</SlowHighlight>, and maximize <SlowHighlight dark={dark}>commercial impact</SlowHighlight>.
             </FadeUpParagraph>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Mail, Phone, Globe } from 'lucide-react';
+import { Mail, Phone, Globe } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export const Footer: React.FC = () => {
@@ -157,14 +157,6 @@ export const Footer: React.FC = () => {
             <Link to="/about" className="hover:text-[#39ff14] transition-colors">Privacy Policy</Link>
             <span>•</span>
             <Link to="/about" className="hover:text-[#39ff14] transition-colors">Terms of Service</Link>
-            <span>•</span>
-            <button
-              onClick={scrollToTop}
-              className="inline-flex items-center space-x-1.5 text-white/90 hover:text-[#39ff14] transition-colors font-semibold cursor-pointer"
-            >
-              <span>Back to Top</span>
-              <ArrowUp className="w-3.5 h-3.5" />
-            </button>
           </div>
         </div>
 

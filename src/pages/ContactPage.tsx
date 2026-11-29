@@ -95,16 +95,16 @@ export const ContactPage: React.FC = () => {
         <ContactSection preselectedService="Web Development" />
       </div>
 
-      {/* Trust & Guarantee Box (Warm White #FAF8F2) */}
-      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] p-8 sm:p-10 border border-[#3670FF]/15 shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] my-2 sm:my-3 text-black">
+      {/* Trust & Guarantee Box (Ultramarine Blue #3670FF) */}
+      <div className="w-full max-w-[1260px] bg-[#3670FF] rounded-[36px] sm:rounded-[48px] p-8 sm:p-10 border border-white/20 shadow-[0_25px_80px_rgba(54,112,255,0.35)] my-2 sm:my-3 text-white">
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
           <div className="flex items-start space-x-3.5">
             <div className="w-10 h-10 rounded-xl bg-white text-[#3670FF] flex items-center justify-center shrink-0 shadow-sm">
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-sans font-bold text-black text-sm">NDAs &amp; IP Protection</h4>
-              <p className="text-black/75 text-xs mt-1">Full intellectual property transfer upon delivery. Strict confidentiality guaranteed.</p>
+              <h4 className="font-sans font-bold text-white text-sm">NDAs &amp; IP Protection</h4>
+              <p className="text-white/80 text-xs mt-1">Full intellectual property transfer upon delivery. Strict confidentiality guaranteed.</p>
             </div>
           </div>
 
@@ -113,8 +113,8 @@ export const ContactPage: React.FC = () => {
               <CheckCircle2 className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-sans font-bold text-black text-sm">Milestone-Based Billing</h4>
-              <p className="text-black/75 text-xs mt-1">Transparent sprint budgets and milestone-based approvals. No unexpected invoices.</p>
+              <h4 className="font-sans font-bold text-white text-sm">Milestone-Based Billing</h4>
+              <p className="text-white/80 text-xs mt-1">Transparent sprint budgets and milestone-based approvals. No unexpected invoices.</p>
             </div>
           </div>
 
@@ -123,8 +123,8 @@ export const ContactPage: React.FC = () => {
               <Clock className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="font-sans font-bold text-black text-sm">Dedicated Team Delivery</h4>
-              <p className="text-black/75 text-xs mt-1">Dedicated senior designer, full-stack engineer, and product manager per project.</p>
+              <h4 className="font-sans font-bold text-white text-sm">Dedicated Team Delivery</h4>
+              <p className="text-white/80 text-xs mt-1">Dedicated senior designer, full-stack engineer, and product manager per project.</p>
             </div>
           </div>
         </div>

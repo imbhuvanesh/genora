@@ -76,21 +76,21 @@ export const ProductsPage: React.FC = () => {
       </div>
 
       {/* =========================================================================
-          STACKED CONTAINER 3: CUSTOM REQUIREMENTS CTA (WARM WHITE #FAF8F2)
+          STACKED CONTAINER 3: CUSTOM REQUIREMENTS CTA (ULTRAMARINE BLUE #3670FF)
          ========================================================================= */}
-      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] p-8 sm:p-10 md:p-12 text-black shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-2 sm:my-3 relative overflow-hidden text-center flex flex-col items-center">
-        <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-[#0C2B80]/10 border border-[#0C2B80]/20 text-black text-xs font-bold uppercase tracking-wider mb-3">
+      <div className="w-full max-w-[1260px] bg-[#3670FF] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] p-8 sm:p-10 md:p-12 text-white shadow-[0_25px_80px_rgba(54,112,255,0.35)] border border-white/20 my-2 sm:my-3 relative overflow-hidden text-center flex flex-col items-center">
+        <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-white/15 border border-white/25 text-[#39ff14] text-xs font-bold uppercase tracking-wider mb-3">
           <span>Need Something Custom?</span>
         </div>
-        <h2 className="font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-black max-w-xl">
+        <h2 className="font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white max-w-xl">
           We engineer bespoke digital solutions tailored to your unique requirements.
         </h2>
-        <p className="text-black/80 text-sm sm:text-base max-w-lg mt-3">
+        <p className="text-white/85 text-sm sm:text-base max-w-lg mt-3">
           From custom SaaS platforms and ERP automation to bespoke mobile apps, our team brings enterprise engineering directly to your business.
         </p>
         <button
           onClick={() => navigate('/contact')}
-          className="mt-6 bg-[#3670FF] text-white hover:bg-[#2256DB] px-8 py-3.5 rounded-full text-sm font-bold tracking-tight transition-all duration-300 shadow-md flex items-center space-x-2 group cursor-pointer"
+          className="mt-6 bg-[#39ff14] text-black hover:bg-white hover:text-black px-8 py-3.5 rounded-full text-sm font-bold tracking-tight transition-all duration-300 shadow-md flex items-center space-x-2 group cursor-pointer"
         >
           <span>Discuss Custom Architecture</span>
           <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
