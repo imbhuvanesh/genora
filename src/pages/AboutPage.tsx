@@ -71,8 +71,8 @@ export const AboutPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Main Narrative & Values Container (Golden #39ff14) */}
-      <div className="w-full max-w-[1260px] bg-[#39ff14] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(57, 255, 20,0.25)] border border-[#0C2B80]/[0.12] my-2 sm:my-3 overflow-hidden">
+      {/* Main Narrative & Values Container (Warm White #FAF8F2) */}
+      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-2 sm:my-3 overflow-hidden">
         <AboutSection onExploreServices={() => navigate('/services')} />
       </div>
 
@@ -86,8 +86,8 @@ export const AboutPage: React.FC = () => {
         <WhyChooseUsSection />
       </div>
 
-      {/* 4-Stage Agile Delivery Process (Golden #39ff14) */}
-      <div className="w-full max-w-[1260px] bg-[#39ff14] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(57, 255, 20,0.25)] border border-[#0C2B80]/[0.12] my-2 sm:my-3 overflow-hidden">
+      {/* 4-Stage Agile Delivery Process (Warm White #FAF8F2) */}
+      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] md:rounded-[56px] shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] border border-[#3670FF]/15 my-2 sm:my-3 overflow-hidden">
         <ProcessSection />
       </div>
 

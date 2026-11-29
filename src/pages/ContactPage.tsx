@@ -95,8 +95,8 @@ export const ContactPage: React.FC = () => {
         <ContactSection preselectedService="Web Development" />
       </div>
 
-      {/* Trust & Guarantee Box (Golden #39ff14) */}
-      <div className="w-full max-w-[1260px] bg-[#39ff14] rounded-[36px] sm:rounded-[48px] p-8 sm:p-10 border border-[#0C2B80]/[0.12] shadow-[0_12px_40px_rgba(57, 255, 20,0.25)] my-2 sm:my-3 text-black">
+      {/* Trust & Guarantee Box (Warm White #FAF8F2) */}
+      <div className="w-full max-w-[1260px] bg-[#FAF8F2] rounded-[36px] sm:rounded-[48px] p-8 sm:p-10 border border-[#3670FF]/15 shadow-[0_20px_60px_-15px_rgba(54,112,255,0.12)] my-2 sm:my-3 text-black">
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
           <div className="flex items-start space-x-3.5">
             <div className="w-10 h-10 rounded-xl bg-white text-[#3670FF] flex items-center justify-center shrink-0 shadow-sm">
