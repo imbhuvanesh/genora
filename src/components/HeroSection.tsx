@@ -396,6 +396,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onGetStarted, onExplor
           {/* Primary CTA: High-contrast Golden #39ff14 with Black font, hovers to White */}
           <button
             onClick={onGetStarted}
+            data-cursor-stick
             className="group px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-[#39ff14] hover:bg-white text-black hover:text-black font-sans font-bold text-xs sm:text-sm tracking-tight flex items-center space-x-2 shadow-[0_8px_25px_rgba(57, 255, 20,0.35)] hover:shadow-[0_12px_35px_rgba(255,255,255,0.45)] hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer focus:outline-none"
           >
             <span>Start a Project</span>
@@ -405,6 +406,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onGetStarted, onExplor
           {/* Secondary CTA: Frosted Glass with Golden Accent */}
           <button
             onClick={onExploreServices}
+            data-cursor-stick
             className="px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/25 font-sans font-semibold text-xs sm:text-sm tracking-tight flex items-center space-x-2 backdrop-blur-md transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer focus:outline-none"
           >
             <Compass className="w-4 h-4 text-[#39ff14]" />

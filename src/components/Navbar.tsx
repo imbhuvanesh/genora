@@ -180,10 +180,14 @@ export const Navbar: React.FC = () => {
                 onClick={() => setExpanded(true)}
                 aria-expanded={false}
                 aria-label={`Open navigation menu. Currently on ${activeSection}`}
-                className="flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full hover:bg-white/[0.08] transition-colors duration-200 cursor-pointer focus:outline-none group"
+                className="flex items-center gap-2 px-2.5 sm:px-3 py-1 rounded-full hover:bg-white/[0.08] transition-colors duration-200 cursor-pointer focus:outline-none group"
               >
-                {/* Subtle Status Indicator Dot */}
-                <span className="w-2 h-2 rounded-full bg-[#39ff14] shadow-[0_0_8px_rgba(57, 255, 20,0.85)] shrink-0" />
+                {/* Brand Logo Sticker */}
+                <img
+                  src="./logo.png"
+                  alt="GENORA"
+                  className="w-6 h-6 rounded-full object-cover shrink-0 drop-shadow-sm group-hover:scale-110 transition-transform duration-200"
+                />
 
                 {/* Dynamic Active Section Label */}
                 <div className="text-left">
@@ -235,9 +239,9 @@ export const Navbar: React.FC = () => {
               {/* Mobile Top Bar with Status and Close Button */}
               <div className="flex sm:hidden items-center justify-between w-full pb-2 mb-1 border-b border-white/10">
                 <div className="flex items-center gap-2 px-1">
-                  <span className="w-2 h-2 rounded-full bg-[#39ff14] shadow-[0_0_8px_rgba(57, 255, 20,0.85)]" />
+                  <img src="./logo.png" alt="GENORA" className="w-6 h-6 rounded-full object-cover shrink-0" />
                   <span className="text-xs font-sans font-semibold text-white/90 uppercase tracking-wider">
-                    Navigation
+                    GENORA
                   </span>
                 </div>
                 <button

@@ -39,9 +39,11 @@ export const Footer: React.FC = () => {
                 className="flex items-center space-x-2.5 mb-4 cursor-pointer group select-none"
                 onClick={scrollToTop}
               >
-                <div className="w-9 h-9 rounded-xl bg-[#39ff14] text-black flex items-center justify-center font-sans font-black text-base shadow-sm group-hover:scale-105 transition-transform duration-200">
-                  G
-                </div>
+                <img
+                  src="./logo.png"
+                  alt="GENORA"
+                  className="w-10 h-10 rounded-full object-cover shadow-sm group-hover:scale-105 transition-transform duration-200 shrink-0"
+                />
                 <div className="flex flex-col">
                   <span className="font-sans font-bold text-lg tracking-tight text-white">GENORA</span>
                   <span className="font-sans font-normal text-white/70 text-[10px] tracking-wider uppercase">Digital Agency</span>

@@ -41,11 +41,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onStartProject }) => {
           href="#"
           className="flex items-center space-x-2.5 text-white group select-none"
         >
-          <div className="w-8 h-8 rounded-xl bg-white text-black flex items-center justify-center font-display font-black text-sm shadow-[0_0_15px_rgba(255,255,255,0.4)] transition-transform group-hover:scale-105">
-            N
-          </div>
+          <img
+            src="./logo.png"
+            alt="GENORA"
+            className="w-8 h-8 rounded-full object-cover shadow-sm transition-transform group-hover:scale-105 shrink-0"
+          />
           <span className="font-display font-bold text-base sm:text-lg tracking-tight text-white">
-            NEXUS<span className="text-zinc-400 font-normal">STUDIO</span>
+            GENORA<span className="text-[#39ff14] font-normal">.AGENCY</span>
           </span>
         </a>
 

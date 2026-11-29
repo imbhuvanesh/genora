@@ -97,6 +97,7 @@ export const PortfolioSection: React.FC = () => {
                 transition={{ duration: 0.75, delay: (idx % 3) * 0.08, ease: [0.19, 1, 0.22, 1] }}
                 whileHover={{ y: -8, transition: { duration: 0.45, ease: [0.19, 1, 0.22, 1] } }}
                 onClick={() => setSelectedProject(project)}
+                data-cursor-text="VIEW"
                 className="cursor-pointer bg-[#0C2B80] rounded-[32px] p-6 sm:p-7 flex flex-col justify-between border border-white/20 shadow-card-soft hover:shadow-card-hover hover:border-[#39ff14]/50 transition-all duration-500 group"
               >
                 <div>
